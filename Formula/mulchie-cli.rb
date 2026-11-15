@@ -3,7 +3,7 @@
 class MulchieCli < Formula
   desc "Command-line monitor and optimizer for machines running many AI agents"
   homepage "https://mulchie.com"
-  version "0.3.0-rc.1"
+  version "0.3.0-rc.5"
   license "MIT"
 
   livecheck do
@@ -14,22 +14,22 @@ class MulchieCli < Formula
   on_macos do
     on_arm do
       url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/mulchie-aarch64-apple-darwin.tar.gz"
-      sha256 "126ef2a341c7194db07c73e953b0ac30b2caa03e0763afb00e9d99706b52afbc"
+      sha256 "07dd7b6e571e9a291656c58082ad36070bc7799d2bc179fbc534124df567e81e"
     end
     on_intel do
       url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/mulchie-x86_64-apple-darwin.tar.gz"
-      sha256 "b25533660c5d5c894d4005bf21840788aef95d47097657515218bd11e26b8c51"
+      sha256 "02e52b18b980b134058f75e94184212a9c1a136a6fa0ccae97692713fb2b9213"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/mulchie-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1a9254c3c26000c71c61c19edc69d4229a4eb8896ed1e05af1f47cf131448e6c"
+      sha256 "c2d73459fc2a4e1f15b21a376f6c33cdfb5b93b379e0b132eeaa33d5ae74a286"
     end
     on_intel do
       url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/mulchie-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "089aa1da798b6d538e981b4f2e8da423b2704eca13ad91867e59ea363f4433c7"
+      sha256 "9e32470c465241cd10165d97f924b367806f34bf73c63e8fbc67a0f6637eef7d"
     end
   end
 
