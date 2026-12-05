@@ -1,8 +1,8 @@
 # Cask template. Rendered by scripts/render-homebrew.sh at release time.
 # 0.3.0 and 4fc8d1493a3c565e8a28c2e764338da369ff5d531c3c79097e4d0131bfabe069 are filled in. The result goes to Casks/mulchie.rb in the tap.
 cask "mulchie" do
-  version "0.3.0"
-  sha256 "4fc8d1493a3c565e8a28c2e764338da369ff5d531c3c79097e4d0131bfabe069"
+  version "0.4.0"
+  sha256 "508a6cc2fdca5b1596d25750ddb58f2b501b845e8d2024e73ea8bd0fba0684ad"
 
   url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/Mulchie_#{version}_universal.dmg"
   name "Mulchie"
