@@ -12,4 +12,4 @@ The command-line tool only (macOS and Linux):
 brew install williamrogersdev/tap/mulchie-cli
 ```
 
-Install one or the other: both provide the `mulchie` command. The files are rendered from the [Mulchie](https://github.com/williamrogersdev/mulchie) release assets.
+Install one or the other: both provide the `mulchie` command. The files are rendered from the [Mulchie](https://github.com/corplyai/mulchie-releases) release assets. From 0.4.0, upgrade with `brew upgrade --cask mulchie`: 0.4.0's own updater reads a channel that gets no more releases.

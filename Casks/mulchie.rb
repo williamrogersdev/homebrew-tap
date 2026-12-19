@@ -1,10 +1,9 @@
-# Cask template. Rendered by scripts/render-homebrew.sh at release time.
-# 0.3.0 and 4fc8d1493a3c565e8a28c2e764338da369ff5d531c3c79097e4d0131bfabe069 are filled in. The result goes to Casks/mulchie.rb in the tap.
+# From the release assets on corplyai/mulchie-releases (SHA256SUMS).
 cask "mulchie" do
-  version "0.4.0"
-  sha256 "508a6cc2fdca5b1596d25750ddb58f2b501b845e8d2024e73ea8bd0fba0684ad"
+  version "0.5.0"
+  sha256 "dff4bcdfce0d6447ec6f948e3f23fed5f9149f14b2ba70903769ae32535a6c87"
 
-  url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/Mulchie_#{version}_universal.dmg"
+  url "https://github.com/corplyai/mulchie-releases/releases/download/v#{version}/Mulchie_#{version}_universal.dmg"
   name "Mulchie"
   desc "Keeps machines running many AI agents healthy"
   homepage "https://mulchie.com/"

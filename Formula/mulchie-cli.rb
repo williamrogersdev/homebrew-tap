@@ -1,9 +1,8 @@
-# Formula template. Rendered by scripts/render-homebrew.sh at release time.
-# The result goes to Formula/mulchie-cli.rb in the tap.
+# From the release assets on corplyai/mulchie-releases (SHA256SUMS).
 class MulchieCli < Formula
   desc "Command-line monitor and optimizer for machines running many AI agents"
   homepage "https://mulchie.com"
-  version "0.3.0"
+  version "0.5.0"
   license "MIT"
 
   livecheck do
@@ -13,23 +12,23 @@ class MulchieCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/mulchie-aarch64-apple-darwin.tar.gz"
-      sha256 "fc067b1b63c6151b1640543f4f0c2f2af3b8ee73123132f1b3fe736090fb5d1d"
+      url "https://github.com/corplyai/mulchie-releases/releases/download/v#{version}/mulchie-aarch64-apple-darwin.tar.gz"
+      sha256 "683531356437304ef8aa23ba0dbd26a2038780df7afe678f41e6f608e82572cf"
     end
     on_intel do
-      url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/mulchie-x86_64-apple-darwin.tar.gz"
-      sha256 "80479d4178f1d5fc147da732a6a9ba3c4947c29362d6ded6781a0a8ecbd2e2f5"
+      url "https://github.com/corplyai/mulchie-releases/releases/download/v#{version}/mulchie-x86_64-apple-darwin.tar.gz"
+      sha256 "57d98b973f6fcfe859ef5ee6f927144ab9f6453c3918304f9ca8a5e1c9444e87"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/mulchie-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "be22eedb0eaa646fbf0e3c38e26247e7a8a292a9cd3f98d3e363607c6001608b"
+      url "https://github.com/corplyai/mulchie-releases/releases/download/v#{version}/mulchie-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "fe85288422f9a7579094af7e3b5895bc9b05980177366b9c3c949a633e0fcc12"
     end
     on_intel do
-      url "https://github.com/williamrogersdev/mulchie/releases/download/v#{version}/mulchie-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "66357c4a611919dd8d6dcc3aa03cd2f5f08b2c8519cec6c6aac88e2c7075f0d3"
+      url "https://github.com/corplyai/mulchie-releases/releases/download/v#{version}/mulchie-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f94b34e7c5d1e0ca6d33a9cf58e12031bddbf7872b68c3bb85794794b5041db5"
     end
   end
 
@@ -37,7 +36,12 @@ class MulchieCli < Formula
   conflicts_with cask: "mulchie", because: "both install a `mulchie` command"
 
   def install
-    bin.install "mulchie"
+    # The tarball unpacks into one directory holding the CLI and the daemon.
+    bin.install "mulchie", "mulchied"
+  end
+
+  def caveats
+    "Start the background service with: mulchie service install"
   end
 
   test do
