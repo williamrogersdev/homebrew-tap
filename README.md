@@ -1,15 +1,3 @@
-# Homebrew tap for Mulchie
+# Homebrew tap
 
-The menu bar app, which includes the `mulchie` command:
-
-```sh
-brew install --cask williamrogersdev/tap/mulchie
-```
-
-The command-line tool only (macOS and Linux):
-
-```sh
-brew install williamrogersdev/tap/mulchie-cli
-```
-
-Install one or the other: both provide the `mulchie` command. The files are rendered from the [Mulchie](https://github.com/williamrogersdev/mulchie) release assets.
+This tap no longer carries Mulchie. The old `williamrogersdev/mulchie` repository is retired; Mulchie now lives in `corplyai/mulchie`.
